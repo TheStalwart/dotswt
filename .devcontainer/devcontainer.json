@@ -14,7 +14,7 @@
             ]
         }
     },
-    // As of February 2026, 
+    // As of February 2026,
     // nix packages defined in "packages" of nix feature
     // are installed, but not exposed to $PATH
     // unless i define the same package list in environment variable
@@ -24,6 +24,7 @@
     "customizations": {
         "vscode": {
             "extensions": [
+                "adguard.adblock",
                 "antcap96.xresources",
                 "DavidAnson.vscode-markdownlint",
                 "eamodio.gitlens",

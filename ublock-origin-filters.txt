@@ -1,0 +1,7 @@
+! ==========================================
+! LinkedIn
+! ==========================================
+
+! 2026-12-27
+! Remove the Games component from the right sidebar
+www.linkedin.com##div:has(> * > * > * > #feedRightNavGamesComponentRef)
