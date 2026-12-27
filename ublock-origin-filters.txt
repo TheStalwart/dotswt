@@ -1,3 +1,9 @@
+! To subscribe to the list in uBlock Origin Dashboard,
+! open "Filter lists" tab of the dashboard,
+! scroll down to "Custom",
+! and paste the following URL into the text box:
+! https://raw.githubusercontent.com/TheStalwart/dotswt/refs/heads/master/ublock-origin-filters.txt
+
 ! ==========================================
 ! LinkedIn
 ! ==========================================
