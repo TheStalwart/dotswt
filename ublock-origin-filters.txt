@@ -29,3 +29,11 @@ feedly.com##.EntryStackablePrompts
 ! between the title and the content
 ! in the Title-Only view of the feed.
 feedly.com##.EntryMetadataWrapper
+
+! ==========================================
+! Citadele Bank
+! ==========================================
+
+! Banner carousel on the bottom never shows anything useful,
+! and is too bright with distracting animations
+online.citadele.lv##ng-banner-carousel
