@@ -4,10 +4,24 @@
 ! and paste the following URL into the text box:
 ! https://raw.githubusercontent.com/TheStalwart/dotswt/refs/heads/master/ublock-origin-filters.txt
 
+
 ! ==========================================
 ! LinkedIn
 ! ==========================================
 
-! 2026-12-27
 ! Remove the Games component from the right sidebar
 www.linkedin.com##div:has(> * > * > * > #feedRightNavGamesComponentRef)
+
+
+! ==========================================
+! Feedly
+! ==========================================
+
+! Remove the social sharing bar
+! between the article header and content
+feedly.com##.shareBarHolder
+
+! Remove the AI-generated summary
+! between the title and the content
+! in the Title-Only view of the feed.
+feedly.com##.EntryMetadataWrapper
