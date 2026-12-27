@@ -21,6 +21,10 @@ www.linkedin.com##div:has(> * > * > * > #feedRightNavGamesComponentRef)
 ! between the article header and content
 feedly.com##.shareBarHolder
 
+! Remove the ad of Feedly Threat Intelligence
+! between the article header and content
+feedly.com##.EntryStackablePrompts
+
 ! Remove the AI-generated summary
 ! between the title and the content
 ! in the Title-Only view of the feed.
