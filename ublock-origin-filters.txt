@@ -30,6 +30,7 @@ feedly.com##.EntryStackablePrompts
 ! in the Title-Only view of the feed.
 feedly.com##.EntryMetadataWrapper
 
+
 ! ==========================================
 ! Citadele Bank
 ! ==========================================
@@ -37,3 +38,11 @@ feedly.com##.EntryMetadataWrapper
 ! Banner carousel on the bottom never shows anything useful,
 ! and is too bright with distracting animations
 online.citadele.lv##ng-banner-carousel
+
+
+! ==========================================
+! WhatsApp
+! ==========================================
+
+! Remove the E2E encryption disclaimer from the chat list
+web.whatsapp.com##[data-testid="chatlist-e2e-message"]
