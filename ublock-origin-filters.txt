@@ -46,3 +46,11 @@ online.citadele.lv##ng-banner-carousel
 
 ! Remove the E2E encryption disclaimer from the chat list
 web.whatsapp.com##[data-testid="chatlist-e2e-message"]
+
+
+! ==========================================
+! Kursi.lv
+! ==========================================
+
+! Remove push notification prompt
+www.kursi.lv##.gr-visual-prompt
